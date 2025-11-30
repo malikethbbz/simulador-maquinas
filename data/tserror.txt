@@ -1,0 +1,72 @@
+# Producto invalido
+m1 venta Z [10]
+
+# Inventario insuficiente (A=0)
+m1 venta A [10]
+
+# Pago insuficiente (precio A=10, paga 5)
+m1 venta A [5]
+
+# Denominacion invalida (billete de 3 no existe)
+m1 venta A [3]
+
+# No hay cambio posible (precio 10, paga 20, pero maquina no tiene efectivo para regresar 10)
+m1 venta A [20]
+
+# Venta con formato malo → debe producir tipo :error
+m1 ventaA10
+
+# Monto sin corchetes con error de digito
+m1 venta A x10
+
+# Error: maquina inexistente
+m999 venta A [10]
+
+# Retirar imposible (no hay efectivo)
+m1 retirar 50
+
+# Retirar con monto invalido
+m1 retirar asd
+
+# Reponer con cantidad no valida
+m1 reponer A xyz
+
+# Producto invalido al reponer
+m1 reponer Z 5
+
+# Transaccion invalida
+m1 bailar salsa
+
+# Venta sin especificar producto
+m1 venta
+
+# Venta sin monto ni pago
+m1 venta A
+
+# Venta con pago vacio
+m1 venta A []
+
+# Venta con pago mixto invalido
+m1 venta A [10 x 5]
+
+# Venta con monto negativo
+m1 venta A -10
+
+# Venta con precio correcto pero denom invalida en maquina 2
+m2 venta C [7]   ; billete 7 no existe
+
+# No hay cambio maquina m2
+m2 venta A [20]
+
+# Inventario insuficiente en m2 (B=1)
+m2 venta B [5] # compra ok
+m2 venta B [5] # ahora debe fallar por inventario insuficiente
+
+# Retirar con cambio imposible m2
+m2 retirar 100
+
+# Reponer formato inválido
+m2 reponer
+
+# Linea completamente invalida
+esto es totalmente invalido

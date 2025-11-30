@@ -1,0 +1,45 @@
+m1 venta A [10 10]        ; paga 20, cuesta 10, cambio 10
+m1 venta B 10             ; pago insuficiente
+m1 venta C [20]           ; pago exacto
+
+m2 reponer A 5
+m2 venta A 20             ; pago exacto
+
+m3 venta B [20]           ; pago 20, precio 15, cambio 5
+
+m4 retirar 50             ; retirar monto válido
+m4 retirar 999            ; no se puede retirar
+
+m5 venta A [5 5]          ; exacto
+m5 venta C [50]           ; necesita cambio
+
+m6 reponer C 10
+
+m7 venta B [10 10]        ; cambio
+m7 venta X [10]           ; producto inválido
+
+m8 venta A 5              ; insuficiente
+
+m9 retirar 15
+
+m10 venta C [20 20]       ; pago 40, precio 20, cambio 20
+
+m11 venta B [5 5 5 5]     ; pagar 20 en puros 5
+
+m12 venta A [50]          ; exceso de cambio → error
+
+m13 reponer B 10
+
+m14 venta C [20]
+
+m15 venta A [1 1 1 1 1 1 1 1 1 1] ; paga 10 en monedas de 1
+
+m16 retirar 20
+
+m17 reponer C 5
+
+m18 venta B 15
+
+m19 venta C [50]          ; necesita cambio
+
+m20 venta A [20]          ; cambio 10

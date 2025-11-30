@@ -1,0 +1,7 @@
+Maquina m5:
+  [ERROR] pago insuficiente
+
+Maquina m8:
+  [ERROR] pago insuficiente
+
+Sin errores globales.

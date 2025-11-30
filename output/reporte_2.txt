@@ -1,0 +1,123 @@
+==============================
+   REPORTE DE SIMULACION
+==============================
+
+Tiempo de ejecucion (ms): 5.136
+
+---- Estadisticas ----
+Ganancia total: 40
+Top 10%: [{:id "m15", :ganancia 20} {:id "m9", :ganancia 10}]
+Reorden productos: ["m13" "m10" "m1"]
+Reorden denominaciones: ["m3" "m7" "m2" "m14"]
+Exceso denom: []
+
+---- Estado final de maquinas ----
+
+Maquina m1
+  Inventario: {:A 0, :B 10, :C 10}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {20 5, 10 5, 5 5, 1 10}
+  Ganancias:  0
+  Logs:
+
+Maquina m10
+  Inventario: {:A 10, :B 10, :C 0}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {20 5, 10 5, 5 5, 1 5}
+  Ganancias:  0
+  Logs:
+
+Maquina m11
+  Inventario: {:A 10, :B 10, :C 10}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {50 1, 20 1}
+  Ganancias:  0
+  Logs:
+
+Maquina m12
+  Inventario: {:A 3, :B 3, :C 3}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {1 5}
+  Ganancias:  0
+  Logs:
+
+Maquina m13
+  Inventario: {:A 10, :B 0, :C 10}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {20 5, 10 5}
+  Ganancias:  0
+  Logs:
+
+Maquina m14
+  Inventario: {:A 9, :B 10, :C 10}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {20 0, 10 1, 5 0, 1 0}
+  Ganancias:  10
+  Logs:
+    [VENTA] A
+
+Maquina m15
+  Inventario: {:A 15, :B 15, :C 14}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {50 10, 20 11}
+  Ganancias:  20
+  Logs:
+    [VENTA] C
+
+Maquina m2
+  Inventario: {:A 10, :B 10, :C 10}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {1 0}
+  Ganancias:  0
+  Logs:
+
+Maquina m3
+  Inventario: {:A 10, :B 10, :C 10}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {50 0, 20 0, 10 0, 5 0, 1 0}
+  Ganancias:  0
+  Logs:
+
+Maquina m4
+  Inventario: {:A 10, :B 10, :C 10}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {20 1, 10 1}
+  Ganancias:  0
+  Logs:
+
+Maquina m5
+  Inventario: {:A 5, :B 5, :C 5}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {50 1}
+  Ganancias:  0
+  Logs:
+
+Maquina m6
+  Inventario: {:A 10, :B 10, :C 10}
+  Precios:    {:A 11, :B 15, :C 19}
+  Efectivo:   {1 20}
+  Ganancias:  0
+  Logs:
+
+Maquina m7
+  Inventario: {:A 10, :B 10, :C 10}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {20 0, 10 0, 5 0, 1 0}
+  Ganancias:  0
+  Logs:
+
+Maquina m8
+  Inventario: {:A 10, :B 10, :C 10}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {1 5}
+  Ganancias:  0
+  Logs:
+
+Maquina m9
+  Inventario: {:A 6, :B 7, :C 7}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {20 5, 10 6}
+  Ganancias:  10
+  Logs:
+    [VENTA] A
+

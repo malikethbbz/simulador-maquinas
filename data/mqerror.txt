@@ -1,0 +1,2 @@
+m1 inv=A:0,B:0,C:0 precios=A:10,B:15,C:20 ef=50:0,20:0,10:0,5:0,1:0 reorden=A:1,B:1,C:1 denomumbral=50:5,20:5,10:5,5:5,1:5 capdenom=50:5,20:5,10:5,5:5,1:5
+m2 inv=A:1,B:1,C:1 precios=A:5,B:5,C:5 ef=50:0,20:1,10:0,5:0,1:0 reorden=A:1,B:1,C:1 denomumbral=50:5,20:5,10:5,5:5,1:5 capdenom=50:1,20:1,10:1,5:1,1:1

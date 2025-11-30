@@ -1,0 +1,14 @@
+m1 inv=A:10,B:10,C:10 precios=A:10,B:15,C:20 ef=50:0,20:0,10:0,5:0,1:50 reorden=A:2,B:2,C:2 denomumbral=50:1 capdenom=50:2
+m2 inv=A:10,B:10,C:10 precios=A:10,B:15,C:20 ef=50:20 reorden=A:2,B:2,C:2 denomumbral=50:10 capdenom=50:15
+m3 inv=A:10,B:10,C:10 precios=A:10,B:15,C:20 ef=20:1,10:1,5:1 reorden=A:2,B:2,C:2 denomumbral=20:2 capdenom=20:5
+m4 inv=A:10,B:10,C:10 precios=A:10,B:15,C:20 ef=1:200 reorden=A:2,B:2,C:2 denomumbral=1:50 capdenom=1:100
+m5 inv=A:10,B:10,C:10 precios=A:10,B:15,C:20 ef=5:100 reorden=A:2,B:2,C:2 denomumbral=5:30 capdenom=5:80
+m6 inv=A:10,B:10,C:10 precios=A:10,B:15,C:20 ef=10:0,5:0,1:0 reorden=A:2,B:2,C:2 denomumbral=10:1 capdenom=10:10
+m7 inv=A:10,B:10,C:10 precios=A:10,B:15,C:20 ef=20:2 reorden=A:2,B:2,C:2 denomumbral=20:2 capdenom=20:2
+m8 inv=A:10,B:10,C:10 precios=A:10,B:15,C:20 ef=10:50 reorden=A:2,B:2,C:2 denomumbral=10:40 capdenom=10:45
+m9 inv=A:10,B:10,C:10 precios=A:10,B:15,C:20 ef=1:3 reorden=A:2,B:2,C:2 denomumbral=1:5 capdenom=1:50
+m10 inv=A:10,B:10,C:10 precios=A:10,B:15,C:20 ef=50:3 reorden=A:2,B:2,C:2 denomumbral=50:2 capdenom=50:4
+m11 inv=A:10,B:10,C:10 precios=A:10,B:15,C:20 ef=20:20 reorden=A:2,B:2,C:2 denomumbral=20:5 capdenom=20:25
+m12 inv=A:10,B:10,C:10 precios=A:10,B:15,C:20 ef=10:10,5:10 reorden=A:2,B:2,C:2 denomumbral=10:5 capdenom=10:20
+m13 inv=A:10,B:10,C:10 precios=A:10,B:15,C:20 ef=5:3 reorden=A:2,B:2,C:2 denomumbral=5:5 capdenom=5:20
+m14 inv=A:10,B:10,C:10 precios=A:10,B:15,C:20 ef=1:1 reorden=A:2,B:2,C:2 denomumbral=1:2 capdenom=1:5

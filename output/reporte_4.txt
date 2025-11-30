@@ -1,0 +1,116 @@
+===============================
+   REPORTE DE SIMULACION
+===============================
+
+Tiempo de ejecucion (ms): 5.4891
+
+---- Estadisticas ----
+Ganancia total: 40
+Top 10%: [{:id "m3", :ganancia 20} {:id "m6", :ganancia 10}]
+Reorden productos: []
+Reorden denominaciones: ["m13" "m9" "m1" "m14"]
+Exceso denom: ["m8" "m4" "m2" "m5"]
+
+---- Estado final de maquinas ----
+
+Maquina m1
+  Inventario: {:A 9, :B 10, :C 10}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {50 0, 20 0, 10 1, 5 0, 1 50}
+  Ganancias:  10
+  Logs:
+    [VENTA] A pagado=10 cambio={}
+
+Maquina m10
+  Inventario: {:A 10, :B 10, :C 10}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {50 3}
+  Ganancias:  0
+  Logs:
+
+Maquina m11
+  Inventario: {:A 10, :B 10, :C 10}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {20 20}
+  Ganancias:  0
+  Logs:
+
+Maquina m12
+  Inventario: {:A 10, :B 10, :C 10}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {10 10, 5 10}
+  Ganancias:  0
+  Logs:
+
+Maquina m13
+  Inventario: {:A 10, :B 10, :C 10}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {5 3}
+  Ganancias:  0
+  Logs:
+
+Maquina m14
+  Inventario: {:A 10, :B 10, :C 10}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {1 1}
+  Ganancias:  0
+  Logs:
+
+Maquina m2
+  Inventario: {:A 10, :B 10, :C 10}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {50 20}
+  Ganancias:  0
+  Logs:
+
+Maquina m3
+  Inventario: {:A 10, :B 10, :C 9}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {20 2, 10 1, 5 1}
+  Ganancias:  20
+  Logs:
+    [VENTA] C pagado=20 cambio={}
+
+Maquina m4
+  Inventario: {:A 10, :B 10, :C 10}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {1 200}
+  Ganancias:  0
+  Logs:
+
+Maquina m5
+  Inventario: {:A 10, :B 10, :C 10}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {5 100}
+  Ganancias:  0
+  Logs:
+
+Maquina m6
+  Inventario: {:A 9, :B 10, :C 10}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {10 1, 5 0, 1 0}
+  Ganancias:  10
+  Logs:
+    [VENTA] A pagado=10 cambio={}
+
+Maquina m7
+  Inventario: {:A 10, :B 10, :C 10}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {20 2}
+  Ganancias:  0
+  Logs:
+
+Maquina m8
+  Inventario: {:A 10, :B 10, :C 10}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {10 50}
+  Ganancias:  0
+  Logs:
+
+Maquina m9
+  Inventario: {:A 10, :B 10, :C 10}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {1 3}
+  Ganancias:  0
+  Logs:
+

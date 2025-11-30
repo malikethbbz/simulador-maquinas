@@ -1,0 +1,85 @@
+==========================
+   REPORTE DE SIMULACION
+==========================
+
+Tiempo (ms): 9.4151
+Ganancia total: 130
+Top 10%: [{:id "m11", :ganancia 20} {:id "m3", :ganancia 20}]
+Reorden productos: ["m1" "m10" "m11" "m12" "m2" "m3" "m4" "m5" "m6" "m7" "m8" "m9"]
+Reorden denominaciones: []
+Exceso denominaciones: []
+
+----- ESTADO FINAL -----
+
+Maquina m1
+  Inventario: {:A 0, :B 10, :C 10}
+  Precios: {:A 10, :B 15, :C 20}
+  Efectivo: {20 5, 10 6}
+  Ganancias: 10
+
+Maquina m10
+  Inventario: {:A 0, :B 1, :C 10}
+  Precios: {:A 10, :B 15, :C 20}
+  Efectivo: {10 6}
+  Ganancias: 10
+
+Maquina m11
+  Inventario: {:A 15, :B 15, :C 0}
+  Precios: {:A 10, :B 15, :C 20}
+  Efectivo: {50 10, 20 1}
+  Ganancias: 20
+
+Maquina m12
+  Inventario: {:A 1, :B 10, :C 10}
+  Precios: {:A 10, :B 15, :C 20}
+  Efectivo: {1 10, 10 1}
+  Ganancias: 10
+
+Maquina m2
+  Inventario: {:A 0, :B 3, :C 10}
+  Precios: {:A 10, :B 15, :C 20}
+  Efectivo: {20 3, 10 5}
+  Ganancias: 0
+
+Maquina m3
+  Inventario: {:A 2, :B 2, :C 1}
+  Precios: {:A 10, :B 15, :C 20}
+  Efectivo: {50 4, 20 1}
+  Ganancias: 20
+
+Maquina m4
+  Inventario: {:A 10, :B 1, :C 10}
+  Precios: {:A 10, :B 15, :C 20}
+  Efectivo: {20 8}
+  Ganancias: 0
+
+Maquina m5
+  Inventario: {:A 3, :B 3, :C 0}
+  Precios: {:A 10, :B 15, :C 20}
+  Efectivo: {10 10, 20 1}
+  Ganancias: 20
+
+Maquina m6
+  Inventario: {:A 10, :B 9, :C 0}
+  Precios: {:A 10, :B 15, :C 20}
+  Efectivo: {50 5}
+  Ganancias: 0
+
+Maquina m7
+  Inventario: {:A 0, :B 1, :C 1}
+  Precios: {:A 10, :B 15, :C 20}
+  Efectivo: {5 20, 10 1}
+  Ganancias: 10
+
+Maquina m8
+  Inventario: {:A 4, :B 2, :C 4}
+  Precios: {:A 10, :B 15, :C 20}
+  Efectivo: {1 50, 15 1}
+  Ganancias: 15
+
+Maquina m9
+  Inventario: {:A 7, :B 0, :C 5}
+  Precios: {:A 10, :B 15, :C 20}
+  Efectivo: {20 4, 15 1}
+  Ganancias: 15
+

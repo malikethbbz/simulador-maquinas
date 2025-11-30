@@ -1,0 +1,39 @@
+m1 venta A [10 10]
+m1 venta B [20]
+m1 venta C [20 20]
+
+m2 venta A [10 10]
+m2 venta B [10 5]
+m2 venta C [20]
+
+m3 venta A [10]
+m3 venta B [10 5]
+m3 venta C [20]
+
+m4 reponer A 5
+m4 reponer C 3
+m4 venta B [20]
+
+m5 venta A [10 5]
+m5 venta B [10 10]
+m5 venta C [20]
+
+m6 venta C [20 10]
+m6 venta A [10]
+m6 reponer C 2
+
+m7 venta A [10]
+m7 venta B [20]
+m7 retirar 20
+
+m8 venta C [20 5]
+m8 venta A [10]
+m8 reponer B 3
+
+m9 venta B [10 5]
+m9 venta C [20]
+m9 venta A [10]
+
+m10 venta A [10]
+m10 venta C [20]
+m10 venta B [10 5]

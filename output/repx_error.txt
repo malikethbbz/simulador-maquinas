@@ -1,0 +1,53 @@
+Maquina m1:
+  [ERROR] producto invalido
+  [ERROR] inventario insuficiente
+  [ERROR] inventario insuficiente
+  [ERROR] inventario insuficiente
+  [ERROR] inventario insuficiente
+  [ERROR] transaccion invalida
+  [ERROR] inventario insuficiente
+  [ERROR] no es posible retirar
+  [ERROR] monto retirar invalido asd
+  [ERROR] cantidad invalida xyz
+  [ERROR] transaccion invalida
+  [ERROR] venta sin producto
+  [ERROR] venta sin monto ni pago valido
+  [ERROR] venta sin monto ni pago valido
+  [ERROR] inventario insuficiente
+  [ERROR] monto invalido -10
+
+Maquina m2:
+  [ERROR] denominacion invalida
+  [ERROR] no hay cambio
+  [ERROR] inventario insuficiente
+  [ERROR] no es posible retirar
+  [ERROR] reponer sin producto
+
+Errores globales:
+  Maquina # linea: # Producto invalido -> [ERROR] transaccion invalida
+  Maquina # linea: # Inventario insuficiente (A=0) -> [ERROR] transaccion invalida
+  Maquina # linea: # Pago insuficiente (precio A=10, paga 5) -> [ERROR] transaccion invalida
+  Maquina # linea: # Denominacion invalida (billete de 3 no existe) -> [ERROR] transaccion invalida
+  Maquina # linea: # No hay cambio posible (precio 10, paga 20, pero maquina no tiene efectivo para regresar 10) -> [ERROR] transaccion invalida
+  Maquina # linea: # Venta con formato malo → debe producir tipo :error -> [ERROR] transaccion invalida
+  Maquina # linea: # Monto sin corchetes con error de digito -> [ERROR] transaccion invalida
+  Maquina # linea: # Error: maquina inexistente -> [ERROR] transaccion invalida
+  Maquina # linea: # Retirar imposible (no hay efectivo) -> [ERROR] transaccion invalida
+  Maquina # linea: # Retirar con monto invalido -> [ERROR] transaccion invalida
+  Maquina # linea: # Reponer con cantidad no valida -> [ERROR] transaccion invalida
+  Maquina # linea: # Producto invalido al reponer -> [ERROR] transaccion invalida
+  Maquina # linea: # Transaccion invalida -> [ERROR] transaccion invalida
+  Maquina # linea: # Venta sin especificar producto -> [ERROR] transaccion invalida
+  Maquina # linea: # Venta sin monto ni pago -> [ERROR] transaccion invalida
+  Maquina # linea: # Venta con pago vacio -> [ERROR] transaccion invalida
+  Maquina # linea: # Venta con pago mixto invalido -> [ERROR] transaccion invalida
+  Maquina # linea: # Venta con monto negativo -> [ERROR] transaccion invalida
+  Maquina # linea: # Venta con precio correcto pero denom invalida en maquina 2 -> [ERROR] transaccion invalida
+  Maquina # linea: # No hay cambio maquina m2 -> [ERROR] transaccion invalida
+  Maquina # linea: # Inventario insuficiente en m2 (B=1) -> [ERROR] transaccion invalida
+  Maquina # linea: # Retirar con cambio imposible m2 -> [ERROR] transaccion invalida
+  Maquina # linea: # Reponer formato inválido -> [ERROR] transaccion invalida
+  Maquina # linea: # Linea completamente invalida -> [ERROR] transaccion invalida
+  Maquina m999 linea:  -> [ERROR] maquina inexistente o transaccion mal formada
+  Maquina esto linea: esto es totalmente invalido -> [ERROR] transaccion invalida
+

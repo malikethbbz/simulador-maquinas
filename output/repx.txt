@@ -1,0 +1,54 @@
+==============================
+   REPORTE DE SIMULACION
+==============================
+
+Tiempo de ejecucion (ms): 2.2055
+
+==== Estadisticas ====
+Ganancia total: 5
+Top 10%: [{:id "m2", :ganancia 5}]
+Reorden productos: ["m1" "m2"]
+Reorden denominaciones: ["m1" "m2"]
+Exceso denom: []
+
+==== Estado final de maquinas ====
+
+Maquina m1
+  Inventario: {:A 0, :B 0, :C 0, :Z 5}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {50 0, 20 0, 10 0, 5 0, 1 0}
+  Ganancias:  0
+  Logs:
+    [REPONER] Z +5
+  Errores locales:
+    [ERROR] producto invalido
+    [ERROR] inventario insuficiente
+    [ERROR] inventario insuficiente
+    [ERROR] inventario insuficiente
+    [ERROR] inventario insuficiente
+    [ERROR] transaccion invalida
+    [ERROR] inventario insuficiente
+    [ERROR] no es posible retirar
+    [ERROR] monto retirar invalido asd
+    [ERROR] cantidad invalida xyz
+    [ERROR] transaccion invalida
+    [ERROR] venta sin producto
+    [ERROR] venta sin monto ni pago valido
+    [ERROR] venta sin monto ni pago valido
+    [ERROR] inventario insuficiente
+    [ERROR] monto invalido -10
+
+Maquina m2
+  Inventario: {:A 1, :B 0, :C 1}
+  Precios:    {:A 5, :B 5, :C 5}
+  Efectivo:   {50 0, 20 1, 10 0, 5 1, 1 0}
+  Ganancias:  5
+  Logs:
+    [VENTA] B
+  Errores locales:
+    [ERROR] denominacion invalida
+    [ERROR] no hay cambio
+    [ERROR] inventario insuficiente
+    [ERROR] no es posible retirar
+    [ERROR] reponer sin producto
+

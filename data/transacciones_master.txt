@@ -1,0 +1,32 @@
+;; falta de cambio + pago insuficiente
+m1 venta A [1]                  ;; pago insuficiente
+m1 venta A [10]                 ;; no hay cambio (efectivo pobre)
+m1 venta B [20 20]              ;; denominación válida pero cambio insuficiente
+
+;; reorden denominaciones + retiro imposible
+m2 venta A 10                   ;; venta sin pago -> precio cubierto? usa monto
+m2 retirar 5                    ;; sin denominaciones → error
+
+;; efectivo vacío
+m3 venta B [20]                 ;; no hay cambio
+m3 retirar 10                   ;; imposible
+
+;; precios custom, venta normal
+m4 venta A [10 10]              ;; debe dejar cambio
+m4 venta C [20 10]              ;; pago exacto? no requiere cambio
+
+;; inventario 0
+m5 venta A [10]                 ;; error inventario insuficiente
+m5 reponer A 5                  ;; reponer producto
+m5 venta A [20]                 ;; ahora sí se puede
+
+;; exceso de denominación
+m6 retirar 50                   ;; retiro válido
+m6 venta C [50]                 ;; venta válida (cambia inventario y efectivo)
+
+;; probar denominación inválida + venta normal
+m7 venta B [3 3]                ;; denominación inexistente → error
+m7 venta B [20]                 ;; válida
+m7 reponer B 2                  ;; reponer stock
+
+;; máquina sin transacciones (check estabilidad)

@@ -1,0 +1,15 @@
+m1 venta A [10]        ; inventario A = 0 → error
+m2 venta A [5]         ; pago insuficiente
+m3 venta B [50]        ; sin cambio → error
+m4 venta C [10]        ; pago insuficiente
+m5 venta A [10]        ; inventario bajo → venta normal
+m6 venta A [1 1 1 1]   ; pago insuf + denominaciones chicas
+m7 venta B [10]        ; sin efectivo
+m8 venta C [20]        ; cambio insuficiente
+m9 venta A [10]        ; normal
+m10 venta C [20]       ; inventario 0
+m11 venta B [20]       ; normal
+m12 venta A [5 5]      ; normal
+m13 venta B [15]       ; inventario 0
+m14 venta A [10]       ; sin cambio
+m15 venta C [20 20]    ; normal

@@ -1,0 +1,19 @@
+m1  retirar 30
+m2  retirar 50
+m3  venta C [50]
+m1  venta B [20]
+m4  venta A [10]
+m5  retirar 15
+m6  retirar 100
+m7  venta A [20]
+m8  venta B [20]
+m9  venta C [20]
+m10 venta A [10 10]
+m11 venta B [20]
+m12 retirar 40
+m13 venta C [20 20]
+m14 venta A [10]
+m15 retirar 30
+m16 venta B [20 5]
+m17 venta C [20]
+m18 retirar 25

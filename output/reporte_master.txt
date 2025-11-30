@@ -1,0 +1,76 @@
+==============================
+   REPORTE DE SIMULACION
+==============================
+
+Tiempo de ejecucion (ms): 2.9047
+
+---- Estadisticas ----
+Ganancia total: 25
+Top 10%: [{:id "m1", :ganancia 25}]
+Reorden productos: ["m1" "m5"]
+Reorden denominaciones: ["m1" "m2"]
+Exceso denom: ["m6"]
+
+---- Estado final de maquinas ----
+
+Maquina m1
+  Inventario: {:A 0, :B 9, :C 10}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {50 0, 20 2, 10 2, 5 0}
+  Ganancias:  25
+  Logs:
+    [VENTA] A
+    [VENTA] B
+
+Maquina m2
+  Inventario: {:A 10, :B 10, :C 10}
+  Precios:    {}
+  Efectivo:   {1 0}
+  Ganancias:  0
+  Logs:
+
+Maquina m3
+  Inventario: {:A 10, :B 10, :C 10}
+  Precios:    {}
+  Efectivo:   {50 0, 20 0, 10 0, 5 0, 1 0}
+  Ganancias:  0
+  Logs:
+
+Maquina m4
+  Inventario: {:A 10, :B 10, :C 10}
+  Precios:    {:A 12, :B 14, :C 18}
+  Efectivo:   {50 3, 20 3, 10 3, 5 3}
+  Ganancias:  0
+  Logs:
+
+Maquina m5
+  Inventario: {:A 5, :B 0, :C 0}
+  Precios:    {}
+  Efectivo:   {50 2, 20 2, 10 2}
+  Ganancias:  0
+  Logs:
+    [REPONER] A +5
+
+Maquina m6
+  Inventario: {:A 5, :B 5, :C 5}
+  Precios:    {}
+  Efectivo:   {50 99, 20 100, 10 100, 5 200, 1 500}
+  Ganancias:  0
+  Logs:
+    [RETIRAR] 50
+
+Maquina m7
+  Inventario: {:B 2}
+  Precios:    {}
+  Efectivo:   {}
+  Ganancias:  0
+  Logs:
+    [REPONER] B +2
+
+Maquina m8
+  Inventario: {}
+  Precios:    {}
+  Efectivo:   {}
+  Ganancias:  0
+  Logs:
+

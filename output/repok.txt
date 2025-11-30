@@ -1,0 +1,125 @@
+==============================
+   REPORTE DE SIMULACION
+==============================
+
+Tiempo de ejecucion (ms): 4.8487
+
+==== Estadisticas ====
+Ganancia total: 332
+Top 10%: [{:id "m10", :ganancia 45}]
+Reorden productos: []
+Reorden denominaciones: []
+Exceso denom: []
+
+==== Estado final de maquinas ====
+
+Maquina m1
+  Inventario: {:A 9, :B 7, :C 4}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {50 5, 20 6, 10 7, 5 9, 1 20}
+  Ganancias:  45
+  Logs:
+    [VENTA] A
+    [VENTA] B
+    [VENTA] C
+  Errores locales:
+
+Maquina m10
+  Inventario: {:A 9, :B 9, :C 9}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {50 5, 20 6, 10 7, 5 11, 1 20}
+  Ganancias:  45
+  Logs:
+    [VENTA] A
+    [VENTA] C
+    [VENTA] B
+  Errores locales:
+
+Maquina m2
+  Inventario: {:A 11, :B 9, :C 8}
+  Precios:    {:A 11, :B 14, :C 18}
+  Efectivo:   {50 3, 20 6, 10 8, 5 10, 1 13}
+  Ganancias:  43
+  Logs:
+    [VENTA] A
+    [VENTA] B
+    [VENTA] C
+  Errores locales:
+
+Maquina m3
+  Inventario: {:A 6, :B 6, :C 6}
+  Precios:    {:A 9, :B 13, :C 17}
+  Efectivo:   {50 5, 20 6, 10 7, 5 11, 1 14}
+  Ganancias:  39
+  Logs:
+    [VENTA] A
+    [VENTA] B
+    [VENTA] C
+  Errores locales:
+
+Maquina m4
+  Inventario: {:A 20, :B 14, :C 18}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {50 6, 20 7, 10 6, 5 9, 1 20}
+  Ganancias:  15
+  Logs:
+    [REPONER] A +5
+    [REPONER] C +3
+    [VENTA] B
+  Errores locales:
+
+Maquina m5
+  Inventario: {:A 5, :B 5, :C 6}
+  Precios:    {:A 12, :B 16, :C 21}
+  Efectivo:   {50 4, 20 6, 10 9, 5 11, 1 13}
+  Ganancias:  28
+  Logs:
+    [VENTA] A
+    [VENTA] B
+  Errores locales:
+    [ERROR] pago insuficiente
+
+Maquina m6
+  Inventario: {:A 8, :B 9, :C 10}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {50 5, 20 6, 10 6, 5 10, 1 20}
+  Ganancias:  30
+  Logs:
+    [VENTA] C
+    [VENTA] A
+    [REPONER] C +2
+  Errores locales:
+
+Maquina m7
+  Inventario: {:A 9, :B 9, :C 10}
+  Precios:    {:A 10, :B 15, :C 20}
+  Efectivo:   {50 3, 20 3, 10 4, 5 9, 1 20}
+  Ganancias:  25
+  Logs:
+    [VENTA] A
+    [VENTA] B
+    [RETIRAR] 20
+  Errores locales:
+
+Maquina m8
+  Inventario: {:A 8, :B 11, :C 7}
+  Precios:    {:A 11, :B 15, :C 19}
+  Efectivo:   {50 4, 20 5, 10 4, 5 10, 1 19}
+  Ganancias:  19
+  Logs:
+    [VENTA] C
+    [REPONER] B +3
+  Errores locales:
+    [ERROR] pago insuficiente
+
+Maquina m9
+  Inventario: {:A 10, :B 10, :C 10}
+  Precios:    {:A 10, :B 14, :C 19}
+  Efectivo:   {50 5, 20 6, 10 7, 5 11, 1 18}
+  Ganancias:  43
+  Logs:
+    [VENTA] B
+    [VENTA] C
+    [VENTA] A
+  Errores locales:
+
